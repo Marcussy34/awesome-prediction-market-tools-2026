@@ -148,6 +148,7 @@ predictefy.com.
 ## Arbitrage
 
 - [ArbBets](https://getarbitragebets.com/?utm_source=predictefy) - Scanning platform calculating cross-venue arbitrage and positive expected value opportunities across Polymarket, Kalshi, and traditional sportsbooks.
+- [Dissonance.fi](https://dissonance.fi/?utm_source=predictefy) - Cross-venue signal feed matching the same event across Kalshi, Polymarket, Limitless and other venues, with fee- and depth-checked gaps and free real-time Telegram alerts.
 - [Eventarb](https://www.eventarb.com/?utm_source=predictefy) - Free web tool calculating price discrepancies and alerting cross-platform arbitrage opportunities across Polymarket, Kalshi, and Robinhood.
 - [Polymarket JB Bot](https://t.me/polymarket_jb_bot?utm_source=predictefy) - Open-source Telegram bot providing automated Polymarket arbitrage alerts, order book depth inspection, and market expiration scanning.
 - [PolyScalping](https://polyscalping.org/?utm_source=predictefy) - Market scanner monitoring Polymarket every 60 seconds to detect arbitrage and scalping opportunities with spread filtering, ROI calculations, and Telegram alerts.
