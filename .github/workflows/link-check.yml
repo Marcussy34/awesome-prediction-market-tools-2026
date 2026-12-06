@@ -35,11 +35,22 @@ jobs:
           fail: false
           output: lychee-report.md
 
-      # Only opens an issue on the scheduled run, so pull requests stay quiet.
-      - name: Open issue on broken links
+      # Reuse an existing open broken-link issue instead of opening a duplicate every week.
+      - name: Find open broken-link issue
+        if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
+        id: existing-issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          num=$(gh issue list --repo "${{ github.repository }}" --label "broken-link" --state open --limit 1 --json number --jq '.[0].number // ""')
+          echo "number=$num" >> "$GITHUB_OUTPUT"
+
+      # Only opens or updates an issue on the scheduled run, so pull requests stay quiet.
+      - name: Open or update issue on broken links
         if: github.event_name == 'schedule' && steps.lychee.outputs.exit_code != 0
         uses: peter-evans/create-issue-from-file@v5
         with:
+          issue-number: ${{ steps.existing-issue.outputs.number }}
           title: Broken links found in README
           content-filepath: lychee-report.md
           labels: broken-link, maintenance
