@@ -13,7 +13,7 @@ knowing, across Polymarket, Kalshi, Hyperliquid, Limitless, Myriad, and the venu
 [prediction market API](https://predictefy.com/en/api?utm_source=predictefy) and SDK for all
 builders.
 
-Predictefy normalizes markets, prices, order books, and trades from 17 venues like Polymarket,
+Predictefy normalizes markets, prices, order books, and trades from 16 venues like Polymarket,
 Kalshi and Hyperliquid into one schema, matching equivalent markets across them to surface price
 gaps, history, and trader intelligence. Integrate once, then change the venue parameter to reach
 REST, WebSocket, TypeScript and Python SDKs, MCP, and SQL. A nine-venue terminal runs at
