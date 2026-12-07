@@ -120,6 +120,7 @@ predictefy.com.
 - [Polymarket Elon Tracker](https://t.me/polymarketbetbot?utm_source=predictefy) - Telegram bot tracking Elon Musk tweet frequencies, live orderbook depth, and outcome probabilities for tweet-count betting markets on Polymarket.
 - [PolymarketDash](https://www.polymarketdash.com/?utm_source=predictefy) - Trader analytics platform for Polymarket focusing on smart money flow tracking, wallet profiling, and historical market metrics.
 - [PolyScope](https://discord.com/invite/polyscope?utm_source=predictefy) - Discord monitoring bot delivering real-time alerts for trending Polymarket contracts, odds shifts, and top trader activity.
+- [PolyShield Check](https://github.com/mazhouyi0-hub/polyshield-check) - Read-only, zero-dependency Python CLI that audits Polymarket LP reward pools against live CLOB books for the `<$1/day` UTC cliff, `rewardsMinSize` hikes, and 72h volatility, MIT licensed.
 - [Polysights](https://app.polysights.xyz/?utm_source=predictefy) - Market analytics dashboard combining custom Polymarket metrics, automated news summaries, and price change alerts.
 - [PolyTracer](https://polytracer.app/?utm_source=predictefy) - Replays Polymarket wallets fill by fill from raw Polygon chain data to recompute win rate, ROI and P&L, with leaderboards and category breakdowns.
 - [PolyVision](https://polyvisionx.com?utm_source=predictefy) - Wallet analyzer calculating copy-trading ratings, Sharpe ratios, and drawdown risks, delivered via Telegram bot, REST API, and MCP server.
