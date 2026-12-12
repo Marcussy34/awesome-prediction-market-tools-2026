@@ -129,6 +129,7 @@ predictefy.com.
 - [Predicting Top](https://predicting.top/?utm_source=predictefy) - Leaderboard platform displaying daily profit and loss, win rates, and on-chain wallet addresses for top Polymarket traders.
 - [Predicts.guru](https://www.predicts.guru/?utm_source=predictefy) - Wallet analysis platform visualizing Polymarket trade histories, risk-return profiles, win probability distributions, and cumulative profit timelines.
 - [Prediedge](https://prediedge.com?utm_source=predictefy) - Whale tracking platform detecting large orders, unusual wallet activity, and volume anomalies across Polymarket and Kalshi.
+- [PrognosX](https://prognosx.com/en) - Sports data terminal for Polymarket showing large pre-match bets and match cards, with a free tier on a 30-minute delay and a paid Pro plan.
 - [sg.tips](https://sg.tips/?utm_source=predictefy) - Live feed of orders from Polymarket and Kalshi traders screened for profit on settled trades, with trader records and match probability charts for sports and esports.
 - [Synthesis](https://synthesis.trade/?utm_source=predictefy) - Multi-venue dashboard displaying live orderbooks, bid-ask depth, and cross-market price comparisons across Polymarket, Kalshi, and Limitless.
 - [Wethr](https://wethr.net/?utm_source=predictefy) - Meteorological data platform providing live forecast models and temperature tracking for weather markets on Polymarket and Kalshi.
