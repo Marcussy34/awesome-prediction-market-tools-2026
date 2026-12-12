@@ -82,6 +82,7 @@ predictefy.com.
 - [OkayBet](https://www.okaybet.app/?utm_source=predictefy) - Prediction market aggregation layer supporting cross-platform parlay betting, automated trading agents, and market discovery.
 - [Predictefy](https://predictefy.com/en/markets?utm_source=predictefy) - Aggregates markets, prices, order books, and trades from nine venues into one interface, with cross-venue market matching and compare views.
 - [Predxy](https://predxy.com/?utm_source=predictefy) - Cross-venue aggregator matching questions across Polymarket, Kalshi, and peer prediction markets into volume-weighted probabilities across politics, sports, economics, and crypto.
+- [Slay Money](https://www.slay.money/?utm_source=predictefy) - Trading app for Polymarket and Hyperliquid HIP-4 markets that compares both order books and routes each order to the better fill, with a 0.15% fee.
 - [trade.fun](https://trade.fun/?utm_source=predictefy) - Multi-asset trading interface combining Polymarket prediction contracts, Solana spot tokens, and leveraged perpetuals with MEV protection.
 - [TradeFox](https://thetradefox.com?utm_source=predictefy) - Prediction market aggregator offering self-custodial order execution, cross-platform liquidity routing, and portfolio management tools.
 
