@@ -63,6 +63,7 @@ predictefy.com.
 - [PolyClaw](https://github.com/chainstacklabs/polyclaw?utm_source=predictefy) - OpenClaw plugin providing automated Polymarket order execution and contrapositive logic for arbitrage hedge discovery.
 - [Polyfactual](https://www.polyfactual.com/?utm_source=predictefy) - Narrative analysis platform combining prediction market data and social sentiment to track event truthfulness.
 - [Polymarket Tips](https://polymarket.tips?utm_source=predictefy) - Social sentiment analysis platform delivering real-time social media intelligence and trade recommendations for Polymarket contracts.
+- [PolyOdds AI](https://www.polyoddsai.com) - AI research estimates on Polymarket markets; every call graded publicly with open accuracy record and paper-trading log. Free Deep Research daily.
 - [PolyPulse](https://www.polypulse.tech/?utm_source=predictefy) - Chrome extension delivering real-time news analysis for Polymarket traders using automated contract detection and local data processing.
 - [Polyseer](https://www.polyseer.xyz/?utm_source=predictefy) - Open-source research platform generating Bayesian probability estimates and evidence-backed reports for Polymarket and Kalshi contracts.
 - [Predictefy MCP](https://www.npmjs.com/package/@predictefy/mcp?utm_source=predictefy) - MCP server exposing normalized market data, cross-venue matching, history, and execution to agents across Polymarket, Kalshi, Hyperliquid, and other venues.
