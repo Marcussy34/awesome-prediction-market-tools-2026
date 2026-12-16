@@ -59,6 +59,7 @@ predictefy.com.
 - [MiroShark](https://github.com/aaronjmars/MiroShark?utm_source=predictefy) - Open-source simulation where hundreds of LLM personas trade a synthetic market and post to mock social feeds, with counterfactual branching.
 - [Octagon AI](https://octagonai.co/?utm_source=predictefy) - Research platform for prediction markets, generating sourced event reports with model-based forecasts and market catalyst analysis.
 - [oracle3](https://github.com/YichengYang-Ethan/oracle3?utm_source=predictefy) - Autonomous trading agent for Kalshi, Polymarket, and DFlow utilizing Wang Transform pricing and constraint-based arbitrage execution under Apache 2.0.
+- [ODDS/MATE](https://www.oddsmate.ai/?utm_source=predictefy) - All-in-one AI sports trading agent you text in iMessage that researches games, finds markets, explains prices, gives picks with reasoning, sends whale and price-move alerts, and places trades by text.
 - [Pigeon](https://pigeon.trade/?utm_source=predictefy) - Multi-platform chat terminal enabling prediction market, crypto, and equities trading across Telegram, Discord, and WhatsApp.
 - [PolyClaw](https://github.com/chainstacklabs/polyclaw?utm_source=predictefy) - OpenClaw plugin providing automated Polymarket order execution and contrapositive logic for arbitrage hedge discovery.
 - [Polyfactual](https://www.polyfactual.com/?utm_source=predictefy) - Narrative analysis platform combining prediction market data and social sentiment to track event truthfulness.
