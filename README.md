@@ -262,6 +262,7 @@ predictefy.com.
 - [PolyFocus](https://t.me/polyfocusbot?utm_source=predictefy) - Telegram trading bot for Polymarket combining copy trading, multi-chain wallet management, and tools for discovering new markets.
 - [Polyfollow](https://www.polyfollow.com/?utm_source=predictefy) - Web app that copies chosen Polymarket traders' buys and sells into your own trading wallet, with trader leaderboards and per-copy budget, odds and stop-loss limits.
 - [Polymtrade](https://polym.trade/?utm_source=predictefy) - Mobile trading terminal for Polymarket markets, pairing order execution with AI-generated market insights on a phone-first interface.
+- [PolyQuant](https://polyquant.vip/start) - Non-custodial Polymarket copy-trading platform on Polygon with a public paper-trading simulator live now and an invite-only beta for real-money execution.
 - [PolyScope Bot](https://polyscope.gitbook.io?utm_source=predictefy) - Wallet tracking and analytics bot using AI models to profile traders and send alerts across Polymarket and other prediction platforms.
 - [Predictify](https://t.me/Predictify_bot?utm_source=predictefy) - Telegram-based, fully on-chain aggregator spanning Polymarket and Solana-native prediction markets, with trade execution, copy trading, and analytics on mobile.
 - [Predicton](https://predicton-guide.gitbook.io?utm_source=predictefy) - TON-native Telegram bot for trading politics, news, and sports predictions, drawing market data and liquidity from Polymarket.
